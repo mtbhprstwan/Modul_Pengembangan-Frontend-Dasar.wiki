@@ -39,3 +39,10 @@ dan file CSS terpisah.
 <div class="p-4 bg-blue-500 text-white rounded-lg">
   Hello Tailwind
 </div>
+
+
+| CSS Konvensional | Tailwind CSS |
+|------------------|--------------|
+| Banyak file CSS | Hampir tanpa file CSS |
+| Naming class manual | Class utilitas siap pakai |
+| Sulit refactor | Mudah refactor |
