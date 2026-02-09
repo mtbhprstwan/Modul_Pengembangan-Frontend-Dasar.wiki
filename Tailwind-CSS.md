@@ -35,7 +35,8 @@ Pendekatan ini berbeda dengan CSS konvensional yang mengandalkan class kustom
 dan file CSS terpisah.
 
 ### Contoh Penggunaan
-`html
+`
+```html
 <div class="p-4 bg-blue-500 text-white rounded-lg">
   Hello Tailwind
 </div>
