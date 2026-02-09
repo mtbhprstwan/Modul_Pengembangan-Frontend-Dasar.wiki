@@ -42,12 +42,15 @@ dan file CSS terpisah.
 </div>
 ```
 
+### Perbandingan dengan CSS Konvensional :
 
 | CSS Konvensional | Tailwind CSS |
 |------------------|--------------|
 | Banyak file CSS | Hampir tanpa file CSS |
 | Naming class manual | Class utilitas siap pakai |
 | Sulit refactor | Mudah refactor |
+
+***
 
 
 ## 2. Responsive Design
