@@ -26,10 +26,10 @@ Setelah mempelajari bab ini, mahasiswa diharapkan mampu:
 ### Konsep Dasar
 Utility-first CSS adalah pendekatan styling di mana setiap class memiliki satu
 tanggung jawab spesifik, seperti mengatur:
-- Spacing (margin, padding)
-- Warna
-- Typography
-- Layout
+* Spacing (margin, padding)
+* Warna
+* Typography
+* Layout
 
 Pendekatan ini berbeda dengan CSS konvensional yang mengandalkan class kustom
 dan file CSS terpisah.
@@ -46,4 +46,20 @@ dan file CSS terpisah.
 | Banyak file CSS | Hampir tanpa file CSS |
 | Naming class manual | Class utilitas siap pakai |
 | Sulit refactor | Mudah refactor |
+
+
+## 2. Responsive Design
+### Tailwind CSS menyediakan responsive utilities berbasis mobile-first dengan breakpoint bawaan:
+
+### Contoh : 
+```html
+<div class="text-sm md:text-base lg:text-lg">
+  Teks responsif
+</div>
+
+Kelebihan Pendekatan Ini : 
+* Tidak perlu media query manual
+* Responsivitas langsung terlihat di markup
+* Mudah dibaca dan dirawat
+
 
