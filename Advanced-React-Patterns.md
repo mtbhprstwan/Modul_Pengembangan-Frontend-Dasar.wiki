@@ -209,7 +209,9 @@ Tujuan
 * UI fleksibel
 * Tanpa conditional rendering kompleks
 
-Studi Kasus 4: Analisis Use Case & Anti-pattern
+***
+
+### Studi Kasus 4: Analisis Use Case & Anti-pattern
 
 Tugas Analisis
 
