@@ -25,10 +25,11 @@ Alur Standar Refresh Token
 
 Ilustrasi Alur
 
-Request API → 401
-↓
- Call /refresh
-↓
- Access Token Baru
-↓
- Retry Request
+**Request API** → **401 Unauthorized**  
+↓  
+**Call `/refresh`**  
+↓  
+**Access Token Baru**  
+↓  
+**Retry Request**
+
