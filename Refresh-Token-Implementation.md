@@ -33,3 +33,45 @@ Ilustrasi Alur
 ↓  
 **Retry Request**
 
+
+***
+
+### 2. Auto Token Renewal
+
+Auto token renewal adalah mekanisme otomatis di frontend untuk:
+* Mendeteksi access token expired
+* Meminta token baru
+* Mengulang request tanpa interaksi user
+Pendekatan Umum
+* Gunakan HTTP interceptor (Axios / Fetch wrapper)
+* Tangani error 401 Unauthorized
+* Gunakan single refresh request (hindari race condition)
+
+Konsep Fetch Wrapper
+```
+async function fetchWithAuth(url: string, options: RequestInit = {}) {
+  let res = await fetch(url, {
+    ...options,
+    headers: {
+      ...options.headers,
+      Authorization: `Bearer ${accessToken}`,
+    },
+  });
+
+  if (res.status === 401) {
+    await refreshToken();
+    res = await fetch(url, {
+      ...options,
+      headers: {
+        ...options.headers,
+        Authorization: `Bearer ${accessToken}`,
+      },
+    });
+  }
+
+  return res;
+}
+```
+
+***
+
