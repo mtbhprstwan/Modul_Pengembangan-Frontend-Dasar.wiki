@@ -106,7 +106,8 @@ Untuk menghindari pengulangan class yang panjang, Tailwind menyediakan @apply
 Studi Kasus Umum
 Anda tergabung dalam tim pengembang frontend yang bertugas membuat website landing page untuk platform edukasi digital bernama EduSmart. Website ini harus responsif, mudah dikembangkan, dan konsisten secara desain dengan memanfaatkan Tailwind CSS.
 
-1. Studi Kasus 1: Utility-first CSS
+### Studi Kasus 1: Utility-first CSS
+
 Permasalahan
 Tim sebelumnya menggunakan CSS konvensional dengan banyak class custom sehingga sulit dirawat dan sering terjadi konflik styling.
 
@@ -139,7 +140,8 @@ Tujuan Pembelajaran
 * Mengurangi ketergantungan pada CSS konvensional
 
 
-2. Studi Kasus 2: Responsive Design
+### Studi Kasus 2: Responsive Design
+
 Permasalahan
 Landing page terlihat baik di desktop, tetapi tampilan mobile kurang optimal.
 
@@ -163,7 +165,8 @@ Tujuan Pembelajaran
 * Memahami mobile-first design
 
 
-3. Studi Kasus 3: Component Styling
+### Studi Kasus 3: Component Styling
+
 Permasalahan
 Terdapat banyak tombol dengan gaya yang sama di berbagai halaman, tetapi class Tailwind terlalu panjang dan berulang.
 
@@ -195,7 +198,7 @@ Tujuan Pembelajaran
 * Mengurangi duplikasi class
 
 
-4. Studi Kasus 4: Best Practices
+### Studi Kasus 4: Best Practices
 
 Permasalahan
 Ukuran file CSS membengkak dan warna tidak konsisten antar halaman.
