@@ -121,6 +121,7 @@ Prinsip Arsitektur yang Baik
 * Disimpan backend
 * Bisa dicabut kapan saja
 5. Clear Separation of Responsibility
+
 | Komponen  | Tanggung Jawab                         |
 |-----------|----------------------------------------|
 | Frontend  | Simpan access token, retry request     |
